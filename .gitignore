@@ -36,8 +36,18 @@ yarn-error.log*
 # vercel
 .vercel
 
+# local backups
+/backup_original_portfolio/
+/Pragadheeshwar-main/
+/Pragadheeshwar-main.zip
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
 
 .vercel
+
+# local backups
+/backup_original_portfolio/
+/Pragadheeshwar-main/
+/Pragadheeshwar-main.zip
